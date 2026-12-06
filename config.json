@@ -1,11 +1,11 @@
 {
     "latest": {
-        "version": "2.0.0",
-        "notes": "Monkey Launch 2.0! Class Clash mode (Gorilla, Gibbon, Baboon, Spider Monkey), Prestige at level 100, watch your friends' games live, likes and guestbooks on islands with an Island of the Week, and shared clan islands.",
-        "windows": "https://github.com/nolancrowley101-bot/monkey-launch-live/releases/download/v2.0.0/MonkeyLaunch-Windows.zip",
-        "linux": "https://github.com/nolancrowley101-bot/monkey-launch-live/releases/download/v2.0.0/MonkeyLaunch-Linux.zip",
-        "mac": "https://github.com/nolancrowley101-bot/monkey-launch-live/releases/download/v2.0.0/MonkeyLaunch-macOS.zip",
-        "windowsSha256": "4e5371d3e44ac9776b6b2aba74820df58e2c37663ccd2cd3b139e61c57a85a6b",
+        "version": "2.1.0",
+        "notes": "Phones: tap the screen to shoot. Map editor on phones and tablets. Fewer launch pads and no wind zones. Bosses can't be juggled in the air forever. New Black outlines setting.",
+        "windows": "https://github.com/nolancrowley101-bot/monkey-launch-live/releases/download/v2.1.0/MonkeyLaunch-Windows.zip",
+        "linux": "https://github.com/nolancrowley101-bot/monkey-launch-live/releases/download/v2.1.0/MonkeyLaunch-Linux.zip",
+        "mac": "https://github.com/nolancrowley101-bot/monkey-launch-live/releases/download/v2.1.0/MonkeyLaunch-macOS.zip",
+        "windowsSha256": "f947c2b9458d5854f5c49925d15a693e373e9a1b98d12beaecdfcdcba625bee5",
         "mandatory": false
     },
     "minVersion": "1.6.6",
